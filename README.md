@@ -83,3 +83,12 @@ modification. Pour repartir de zéro : `DROP DATABASE gestion_employes;` puis re
 `hibernate.cfg.xml` est ignoré par Git (il contient le mot de passe MySQL). `hibernate.cfg.xml.example`
 sert de modèle : chaque membre du binôme le copie en `hibernate.cfg.xml` et renseigne son propre
 utilisateur et mot de passe MySQL. Ne jamais commiter de mot de passe.
+
+## Réalisé par
+
+Ce projet a été réalisé en binôme par :
+
+- **Asma Bari**
+- **Nouhaila Azendoure**
+
+ENSA Agadir — Module Architecture JEE — Année universitaire 2026–2027.
